@@ -1,0 +1,67 @@
+                        Starting out
+
+#Helpful tip if you type out anything in the terminals TAB button will automatically fill in the word for you
+harvest() //copy and past click 5 run program 5 times to get 5 Hay.
+
+#add a pound sign to the beginning of your code to make comments
+#Click top right and buy while (function/operator)
+#Don't try anything too advanced trust me you will learn it in no time..*
+#Let's run a continuous looped program
+
+while True:
+  harvest()
+  do_a_flip()
+
+#We need 50 hay to buy the entity bush to get wood*
+#You have to buy speed to unlock the bush
+#You can also buy the expand and we will progress to the next farming stage
+#You can run this program if you want to just stick to collecting Hay
+
+while True:
+  harvest()
+  do_a_flip()
+  move(North)
+
+#Next, we have the enitity bush. Let's add that into our programmed loop.
+
+while True:
+	if can_harvest():
+		harvest()
+		plant(Entities.bush)
+		move(North)
+		if can_harvest():
+			harvest()
+			plant(Entities.bush)
+			move(North)
+		if can_harvest():
+			harvest()
+			plant(Entities.bush)
+			move(North)
+
+#Moving on forward time to learn how to till and plant Carrots and use water to make plants grow faster.
+#Once, watering is unlocked it will automatically collect and can be used.
+#We are going to expand our farm again.
+#Don't stress it's just know getting fun.
+#We now need to buy operators.
+#And also senses basically real world sensors
+#We are now going to teach our drone how to technically GPS navigate.
+#Copy and paste this code and watch the magic.
+#It does cost 2 wood & 2 Hay for 1 single carrot
+
+A row of Carrots:
+
+	while True:
+		if can_harvest():
+			harvest()
+		move(East)
+		if get_ground_type() == Grounds.Soil:
+			plant(Entities.Carrot)
+			move(East)
+		else:
+			break
+
+
+
+
+
+
